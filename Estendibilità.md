@@ -18,9 +18,9 @@ Le interfacce `Proposizione` e `Validatore` definiscono contratti astratti indip
 
 Questo segue il principio di **inversione delle dipendenze**: il codice che orchestra il gioco dipende da astrazioni, non da classi concrete.
 
-## 3. Gerarchia `Personaggio` estendibile
+## 3. `Personaggio` è estendibile
 
-La classe astratta `Personaggio` (nome, professione, metodo astratto `presentati()`) è pensata per essere estesa: oltre a `NPC` e `PersonaggioPrincipale`, si possono aggiungere **nuovi tipi di personaggio** (es. un antagonista con comportamento dedicato) ereditando i campi comuni e implementando la propria logica di presentazione, senza duplicare codice.
+La classe astratta `Personaggio` è pensata per essere estesa: oltre a `NPC` e `PersonaggioPrincipale`, si possono aggiungere **nuovi tipi di personaggio** (es. un antagonista con comportamento dedicato) ereditando i campi comuni e implementando la propria logica di presentazione, senza duplicare codice.
 
 ## 4. `SceneController` disaccoppiato dai controller concreti
 
@@ -28,11 +28,7 @@ La classe astratta `Personaggio` (nome, professione, metodo astratto `presentati
 
 - per aggiungere una **nuova schermata** (nuovo file FXML + nuovo controller) è sufficiente che il nuovo controller esponga un metodo `setPartita` con la firma attesa: non è necessario modificare `SceneController` per ogni nuova scena aggiunta al gioco.
 
-## 5. Factory per la creazione degli NPC
-
-`NPCFactory` centralizza la logica di trasformazione "dato grezzo → oggetto di dominio" per gli NPC. Estendere il processo di creazione (es. NPC con più oggetti, NPC con comportamenti speciali) richiede di intervenire in un unico punto, senza disseminare logica di costruzione in `GeneratorePartita` o nei controller.
-
-## 6. Costanti di gioco centralizzate
+## 5. Costanti di gioco centralizzate
 
 `CostantiGioco` raccoglie in un unico punto i parametri configurabili del gioco (numero di giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene). Modificare, ad esempio, il numero di giornate o di NPC per giornata parte da qui.
 
