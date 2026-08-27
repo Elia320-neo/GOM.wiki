@@ -1,7 +1,7 @@
 
 Il progetto si impegna a seguire i principi SOLID 🪨 pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti, limitando la scrittura di spaghetti code 🍝.
 
-## 1. Aggiunta di contenuti statici
+## 1. Aggiungere contenuti statici
 
 NPC, narrazioni e proposizioni sono risorse che vivono in tre file JSON separati (`npc.json`, `narrazioni.json`, `archivio_esiti.json`. Questo permette di:
 
