@@ -2,9 +2,8 @@
  
 ## Partita "one-shot"
  
-GOM **non implementa un sistema di salvataggio/caricamento** dello stato di gioco tra sessioni diverse. Come esplicitamente documentato nel Javadoc della classe `Partita`:
- 
-> *"Orchestra una partita 'one-shot': nessun dato viene salvato fra partite diverse."*
+GOM **non implementa un sistema di salvataggio/caricamento** dello stato di gioco tra sessioni diverse ma si limita
+ad orchestrare partite a se stanti dove nessun dato viene salvato fra partite diverse.
  
 Lo stato di una partita (`Partita`, `Giornata`, `NPC`, `PersonaggioPrincipale`, ecc.) vive **esclusivamente in memoria (RAM)** per tutta la durata dell'esecuzione dell'applicazione e viene distrutto alla chiusura del programma o all'avvio di una nuova partita (pulsante "Gioca di nuovo").
  
