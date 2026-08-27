@@ -37,3 +37,8 @@ L’applicazione si impegna a:
 - facilitare l’integrazione di nuove funzionalità
 - fornire un'interfaccia grafica
 - fornire meccanismi per la persistenza dei dati
+
+
+---
+
+Un ringraziamento speciale a Bianca per la collaborazione nella scrittura dei testi e del filo narrativo
