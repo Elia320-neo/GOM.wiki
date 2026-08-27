@@ -30,13 +30,13 @@ I percorsi di questi file sono centralizzati come costanti in `CostantiGioco` (`
  
 ## Dal dato grezzo al modello di dominio
  
-I file JSON non vengono deserializzati direttamente nelle classi di dominio ma si utilizano dei **DTO** dedicati (`NPCData`, `NarrazioneData`), semplici contenitori di campi pubblici che rispecchiano la struttura del JSON.
-L'utilizzo dei DTO è preferibile in quanto permette di separare la rappresentazione dei dati esterni dalla logica del dominio, evitando di vincolare le classi del dominio alla struttura dei dati e al formato di serializzazione.
+I file JSON non vengono deserializzati direttamente nelle classi di dominio ma si utilizano dei **DTO** dedicati (`NPCData`, `NarrazioneData`), semplici contenitori di campi pubblici che rispecchiano la struttura del JSON.<br>
+L'utilizzo dei DTO è preferibile in quanto permette di separare la rappresentazione dei dati esterni dalla logica del dominio.
  
 La trasformazione da DTO a oggetto di dominio è responsabilità di classi dedicate:
  
 - `NPCFactory.crea(NPCData, String intuizione)` costruisce un `NPC` completo (con relativo `Item`) a partire da un `NPCData`;
-- `GeneratorePartita` orchestra l'intero processo, combinando `NPCData`, narrazioni e `ArchivioProposizioni` per produrre una `Partita` pronta al gioco.
+- `GeneratorePartita` orchestra l'intero processo, combinando `NPCData`, narrazioni e `ArchivioProposizioni` per produrre una `Partita` pronta al gioco.<br>
 Questa separazione (JSON → DTO → Factory → Modello di dominio) disaccoppia il formato di persistenza dei dati dalla struttura interna del dominio: il formato del JSON può evolvere senza impattare direttamente le classi di gioco, e viceversa.
  
 ## Coerenza dei dati
