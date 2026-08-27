@@ -1,28 +1,28 @@
+# 🤖 Dichiarazione uso dell'AI
 
+Durante lo sviluppo del progetto GOM sono stati utilizzati strumenti di Intelligenza Artificiale come supporto alle attività di progettazione e implementazione.
 
-Questa pagina dichiara in modo dettagliato in che modo e con quale scopo sono stati utilizzati strumenti di Intelligenza Artificiale nella realizzazione del progetto GOM, in conformità con quanto richiesto dalle linee guida del corso.
+## 🧠 Claude Code (Anthropic)
 
-## Scopo dell'utilizzo
+È stato utilizzato Claude Code come strumento di generazione di template:
 
-Gli strumenti di AI sono stati impiegati come **supporto allo sviluppo**, non come sostituto del lavoro di progettazione e implementazione. Nello specifico, sono stati utilizzati per tre finalità:
+- Generazione di una prima versione non stabile di template per classi e metodi (scheletri di classi, firme di metodo, struttura iniziale dei controller JavaFX), usata come punto di partenza da rifinire manualmente.
+- Supporto nella comprensione e nella correzione di errori di compilazione (JavaFX/FXML, generics con Gson/`TypeToken`, gestione delle eccezioni).
 
-1. **Modellazione della conoscenza del dominio**
-   Supporto nella definizione dei concetti del dominio di gioco (personaggi, giornate, proposizioni, oggetti/validatori), nell'individuazione delle relative responsabilità e nella definizione delle gerarchie tra le classi (es. distinzione tra `Personaggio` astratto e le sue specializzazioni `NPC`/`PersonaggioPrincipale`; separazione tra `Proposizione` e `Validatore` come interfacce distinte).
+## 🤝 GitHub Copilot
 
-2. **Generazione di template iniziali (bozze non stabili)**
-   Generazione di una **prima versione non stabile** di template per classi e metodi (scheletri di classi, firme di metodo, struttura iniziale dei controller JavaFX), utilizzata come punto di partenza da rifinire manualmente, non come codice definitivo.
+È stato utilizzato GitHub Copilot come strumento di confronto sulla modellazione:
 
-3. **Comprensione e gestione degli errori di compilazione**
-   Supporto nella diagnosi e comprensione di errori di compilazione (es. legati a JavaFX/FXML, generics con Gson/`TypeToken`, gestione delle eccezioni) durante lo sviluppo.
+- Discussione sulla modellazione del dominio (personaggi, giornate, proposizioni, oggetti/validatori) e sulla definizione delle gerarchie tra le classi.
+- Confronto sulla separazione delle responsabilità tra `model`, `controller`, `interfaces` e `utils`.
+- Chiarimenti su concetti Java e JavaFX incontrati durante lo sviluppo.
 
-## Processo di validazione e integrazione
+## ⚠️ Intervento personale
 
-Ogni elemento prodotto con l'ausilio dell'AI ed effettivamente integrato nel progetto è stato sottoposto al seguente processo prima di essere considerato parte stabile del codice:
+L'intero codice è stato:
 
-- **Comprensione ed analisi**: il codice suggerito non è stato copiato senza essere prima compreso nel dettaglio.
-- **Modifica e adattamento manuale**: il codice è stato rivisto, corretto e adattato manualmente alle scelte di design del progetto, al fine di ottenere una versione stabile e coerente con il resto della codebase.
-- **Test e caricamento sul repository remoto**: solo dopo verifica del corretto funzionamento, il codice è stato testato (esecuzione manuale del gioco) e caricato (commit/push) sul repository Git.
+- revisionato e personalizzato manualmente;
+- adeguato alla struttura del progetto;
+- sottoposto a test e corretto personalmente.
 
-## Responsabilità autoriale
-
-L'autore del progetto (Elia Magini) rimane responsabile delle scelte di design, dell'architettura complessiva, della correttezza del codice e di ogni riga presente nel repository. L'AI è stata utilizzata come strumento di supporto al processo di sviluppo, in modo analogo ad altri strumenti (IDE, autocompletamento, documentazione), e non ha operato in autonomia sul repository.
+La logica di gioco, il model, i controller e le interfacce sono stati scritti autonomamente dall'autore del progetto. Il supporto AI è stato utilizzato per generare bozze iniziali di template e per discutere le scelte di modellazione, sotto costante guida e verifica critica da parte dell'autore.
