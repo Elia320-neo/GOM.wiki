@@ -1,4 +1,3 @@
-Welcome to the GOM wiki!
 
 **GOM** è un RPG (Role Playing Game) thriller con interfaccia grafica, sviluppato in **Java 25** con **JavaFX**, realizzato come progetto d'esame per il corso di *Metodologie di Programmazione*.
  
