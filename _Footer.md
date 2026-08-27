@@ -14,3 +14,4 @@ Il gioco è ispirato alla short story horror di Harlan Ellison *[I Have No Mouth
 * [Responsabilità delle classi](https://github.com/Elia320-neo/GOM/wiki/Responsabilit%C3%A0-individuate)
 * [Persistenza dei dati](https://github.com/Elia320-neo/GOM/wiki/Organizzazione-e-persistenza-dei-dati)
 * [Sviluppi futuri](https://github.com/Elia320-neo/GOM/wiki/Sviluppi-futuri)
+* [Uso di Strumenti AI]()
