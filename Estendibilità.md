@@ -1,9 +1,9 @@
 
 Il progetto si impegna a seguire i principi SOLID 🪨 pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti, limitando la scrittura di spaghetti code 🍝.
 
-## 1. Contenuti di gioco esternalizzati in JSON
+## 1. Aggiunta di contenuti statici
 
-NPC, narrazioni e proposizioni **non sono codificati nel sorgente Java**, ma vivono in tre file JSON separati (`npc.json`, `narrazioni.json`, `archivio_esiti.json`. Questo permette di:
+NPC, narrazioni e proposizioni sono risorse che vivono in tre file JSON separati (`npc.json`, `narrazioni.json`, `archivio_esiti.json`. Questo permette di:
 
 - aggiungere nuovi NPC, oggetti, intuizioni o testi narrativi semplicemente modificando i file JSON, **senza ricompilare l'applicazione**;
 - gestire il bilanciamento/contenuto del gioco (quante proposizioni vere/false, quanti NPC) separatamente dalla logica di programmazione.
