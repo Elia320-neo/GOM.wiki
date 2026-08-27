@@ -9,13 +9,15 @@ Durante lo sviluppo del progetto GOM sono stati utilizzati strumenti di Intellig
 
 - Supporto nella comprensione e nella correzione di errori di compilazione (JavaFX/FXML, generics con Gson/`TypeToken`, gestione delle eccezioni).
 
+- Assistenza nella creazione delle schermate di gioco `.fxml` e dello stile delle schermate di gioco `.css`
+
 ## GitHub Copilot
 
 È stato utilizzato GitHub Copilot come strumento di confronto sulla modellazione:
 
 - Discussione sulla modellazione del dominio (personaggi, giornate, proposizioni, oggetti/validatori) e sulla definizione delle gerarchie tra le classi.
 - Confronto sulla separazione delle responsabilità tra `model`, `controller`, `interfaces` e `utils`.
-- Chiarimenti su concetti Java e JavaFX incontrati durante lo sviluppo.
+- Chiarimenti su concetti di JavaFX incontrati durante lo sviluppo.
 
 ## Intervento personale
 
