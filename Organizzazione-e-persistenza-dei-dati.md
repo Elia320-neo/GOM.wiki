@@ -44,6 +44,4 @@ Questa separazione (JSON → DTO → Factory → Modello di dominio) disaccoppia
  
 - che siano disponibili almeno **9 NPC** (`NPC_TOTALI = NPC_PER_GIORNATA × NUMERO_GIORNATE`, entrambi definiti in `CostantiGioco`);
 - che esista una narrazione per **ciascuna** delle 3 giornate;
-- che l'`ArchivioProposizioni` contenga almeno tante proposizioni quanti sono gli NPC totali, così da poter assegnare un'intuizione univoca a ciascun NPC senza ripetizioni.
-In caso contrario viene sollevata un'`IllegalStateException` con un messaggio che indica esattamente il dato mancante o insufficiente.
- 
+- che l'`ArchivioProposizioni` contenga almeno tante proposizioni quanti sono gli NPC totali
