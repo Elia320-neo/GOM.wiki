@@ -69,10 +69,10 @@ Responsabilità: mostrare il riepilogo finale (esperienza, livello, validazioni)
 ## Package `utils`
 
 ### `CostantiGioco` (final)
-Responsabilità: contenitore centralizzato di costanti di configurazione (numero giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene FXML). Evita "numeri/stringhe magici" sparsi nel codice.
+Responsabilità: contenitore centralizzato di costanti di configurazione (numero giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene FXML). 
 
 ### `NPCData` / `NarrazioneData` (DTO)
-Responsabilità: rappresentare, come semplici *Data Transfer Object*, la struttura grezza rispettivamente di un NPC e di una narrazione di giornata così come deserializzata da JSON, disaccoppiando il formato di persistenza dal modello di dominio (`NPC`, `Giornata`).
+Responsabilità: rappresentano sottoforma di DTO la struttura grezza di un NPC e di una narrazione di giornata così come deserializzata da JSON, disaccoppiando il formato di persistenza dal modello di dominio (`NPC`, `Giornata`).
 
 ### `ParserNPC`, `ParserNarrazioni`, `ParserProposizioni`
 Responsabilità: caricare e deserializzare (tramite **Gson**) rispettivamente `npc.json`, `narrazioni.json` e `archivio_esiti.json` dal classpath dell'applicazione, restituendo DTO o, nel caso di `ParserProposizioni`, direttamente un `ArchivioProposizioni` pronto all'uso. Ognuna incapsula la gestione degli errori di lettura/parsing (risorsa mancante, JSON malformato) sollevando un'eccezione esplicita.
