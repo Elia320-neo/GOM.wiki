@@ -48,14 +48,14 @@ Contratto per un elemento in grado di validare un'intuizione fornita dal giocato
 
 ## Package `controller`
 
-### `MainApp extends Application`
+### `MainApp`
 Loader del programma. Responsabilità: 
 - configurare lo `Stage` principale 
 - caricare la scena iniziale (`start.fxml`) 
 - impostare dimensioni/titolo della finestra.
 
 ### `SceneController`
-Responsabilità: **utility centralizzata per il cambio di scena**. Carica un file FXML, ne recupera il controller e — tramite reflection (`getMethod("setPartita", ...)`) — gli passa i dati necessari (`Partita`, ed eventualmente un testo), senza dover conoscere in anticipo il tipo concreto del controller di destinazione. Mantiene un riferimento statico allo `Stage` principale.
+Responsabilità: gestire la navigazione tra le diverse scene dell'applicazione JavaFX.
 
 ### `StartController`
 Gestisce la schermata iniziale. Responsabilità:
@@ -66,7 +66,7 @@ Gestisce la schermata iniziale. Responsabilità:
 - passare alla schermata di narrazione introduttiva.
 
 ### `NarrazioneController`
-Responsabilità: mostrare il testo narrativo, distinguendo tra narrazione introduttiva (una tantum) e narrazione della giornata corrente; gestire il passaggio alla schermata di gioco o, se la partita è terminata, alla schermata finale.
+Responsabilità: mostrare il testo narrativo, distinguendo tra narrazione introduttiva e narrazione della giornata corrente, gestire il passaggio alla schermata di gioco o, se la partita è terminata, alla schermata finale.
 
 ### `GameController`
 Responsabilità: gestire l'intero ciclo di interazione con gli NPC di una giornata — visualizzazione dei dati dell'NPC corrente, gestione delle scelte "Fidati"/"Non fidarti", visualizzazione dell'oggetto ricevuto, verifica dell'esito reale, aggiornamento delle statistiche a video e avanzamento all'NPC successivo (o ritorno alla narrazione a fine giornata).
