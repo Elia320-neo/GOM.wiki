@@ -5,14 +5,15 @@ Il progetto si impegna a seguire i principi SOLID 🪨 pensati per rendere più 
 
 NPC, narrazioni e proposizioni sono risorse che vivono in tre file JSON separati (`npc.json`, `narrazioni.json`, `archivio_esiti.json`. Questo permette di:
 
-- aggiungere nuovi NPC, oggetti, intuizioni o testi narrativi semplicemente modificando i file JSON, **senza ricompilare l'applicazione**;
-- gestire il bilanciamento/contenuto del gioco (quante proposizioni vere/false, quanti NPC) separatamente dalla logica di programmazione.
+- aggiungere nuovi NPC, oggetti, intuizioni o testi narrativi semplicemente modificando i file JSON, **senza ricompilare l'applicazione**
+- gestire il bilanciamento/contenuto del gioco (quante proposizioni vere/false, quanti NPC) separatamente dalla logica di programmazione
 
 ## 2. Interfacce 
 
 Le interfacce `Proposizione` e `Validatore` definiscono contratti astratti indipendenti dalle implementazioni concrete attuali.
 
-- è possibile introdurre **nuovi tipi di proposizione** (es. proposizioni con esiti multipli, pesate, con scadenza) implementando `Proposizione`, senza toccare `ArchivioProposizioni`, `PersonaggioPrincipale` o `GeneratorePartita`, che dipendono solo dall'interfaccia;
+- è possibile introdurre **nuovi tipi di proposizione** (es. proposizioni con esiti multipli, pesate, con scadenza) implementando `Proposizione`, senza toccare `ArchivioProposizioni`, `PersonaggioPrincipale` o `GeneratorePartita`, che dipendono solo dall'interfaccia
+
 - allo stesso modo, è possibile introdurre **nuovi tipi di oggetto/validatore** (diversi da `Item`) implementando `Validatore`, riutilizzabili ovunque un `NPC` si aspetti un validatore, senza modificare la classe `NPC`.
 
 Questo segue il principio di **inversione delle dipendenze**: il codice che orchestra il gioco dipende da astrazioni, non da classi concrete.
