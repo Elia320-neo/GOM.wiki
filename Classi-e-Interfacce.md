@@ -69,16 +69,16 @@ Responsabilità: mostrare il riepilogo finale (esperienza, livello, validazioni)
 ## Package `utils`
 
 ### `CostantiGioco` (final)
-Responsabilità: contenitore centralizzato di costanti di configurazione (numero giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene FXML). 
+Responsabilità: contenere costanti di configurazione (numero giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene FXML). 
 
 ### `NPCData` / `NarrazioneData` (DTO)
-Responsabilità: rappresentano sottoforma di DTO la struttura grezza di un NPC e di una narrazione di giornata, disaccoppiando il formato di persistenza dal modello di dominio (`NPC`, `Giornata`).
+Responsabilità: rappresentare sottoforma di DTO la struttura grezza di un NPC e di una narrazione di giornata, disaccoppiando il formato di persistenza dal modello di dominio (`NPC`, `Giornata`).
 
 ### `ParserNPC`, `ParserNarrazioni`, `ParserProposizioni`
 Responsabilità: caricare e deserializzare (tramite **Gson**) rispettivamente `npc.json`, `narrazioni.json` e `archivio_esiti.json` dal classpath dell'applicazione.
 
 ### `NPCFactory`
-Responsabilità: **Factory** per la creazione di oggetti `NPC` di dominio a partire da un `NPCData` (DTO) e da una stringa di intuizione, costruendo internamente anche l'`Item` associato collegato all'`ArchivioProposizioni`.
+Responsabilità: costruire oggetti di dominio a partire da un `NPCData` (DTO) e da una stringa di intuizione, costruendo internamente anche l'`Item` associato collegato all'`ArchivioProposizioni`.
 
 ### `NavigazioneTastiera` (final, utility statica)
 Responsabilità: abilitare la navigazione da tastiera (frecce sinistra/destra, invio) su un insieme di pulsanti di una schermata, in modo riutilizzabile da qualsiasi controller, senza duplicare la logica di gestione degli eventi tastiera.
