@@ -2,4 +2,4 @@
 * [Funzionalità implementate](https://github.com/Elia320-neo/GOM/wiki/Funzionalit%C3%A0-implementate)
 * [Responsabilità delle classi](https://github.com/Elia320-neo/GOM/wiki/Responsabilit%C3%A0-individuate)
 * [Persistenza dei dati](https://github.com/Elia320-neo/GOM/wiki/Organizzazione-e-persistenza-dei-dati)
-* [Sviluppi futuri]()
+* [Sviluppi futuri](https://github.com/Elia320-neo/GOM/wiki/Sviluppi-futuri)
