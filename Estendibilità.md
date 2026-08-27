@@ -1,5 +1,6 @@
 
-Il progetto adotta alcuni accorgimenti architetturali pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti senza dover modificare in profondità il codice esistente.
+Il progetto si impegna a seguire i principi SOLID pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti, limitando
+lo spaghetti code 🍝.
 
 ## 1. Contenuti di gioco esternalizzati in JSON
 
