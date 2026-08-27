@@ -4,8 +4,6 @@ Dettaglio di ogni classe/interfaccia sviluppata, con la relativa responsabilità
 
 ## Package `model`
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/7e387f20-d97c-40fa-84c6-6549c9551e51" />
-
 ### `Personaggio` 
 Astrazione comune a personaggio giocante e non giocante.<br> 
 
@@ -57,6 +55,9 @@ Responsabilità: costruire una `Partita` completa a partire dai dati grezzi. Nel
 - verifica che siano disponibili abbastanza NPC 
 - seleziona gli NPC e assegna loro un'intuizione
 - crea il `PersonaggioPrincipale` del giocatore
+
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/7e387f20-d97c-40fa-84c6-6549c9551e51" />
+<br>
 
 ## Package `interfaces`
 
