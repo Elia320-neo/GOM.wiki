@@ -24,7 +24,7 @@ Il giocatore deve:
 * [Responsabilità delle classi](https://github.com/Elia320-neo/GOM/wiki/Responsabilit%C3%A0-individuate)
 * [Persistenza dei dati](https://github.com/Elia320-neo/GOM/wiki/Organizzazione-e-persistenza-dei-dati)
 * [Sviluppi futuri](https://github.com/Elia320-neo/GOM/wiki/Sviluppi-futuri)
-* [Uso di Strumenti AI]()
+* [Uso di Strumenti AI](https://github.com/Elia320-neo/GOM/wiki/Dichiarazione-sull'uso-di-strumenti-di-AI)
 
 
 ## Obiettivo del progetto
