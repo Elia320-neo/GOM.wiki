@@ -1,5 +1,5 @@
 * [Descrizione del gioco]()
-* [Funzionalità implementate]()
+* [Funzionalità implementate](url)
 * [Responsabilità delle classi]()
 * [Persistenza dei dati]()
 * [Sviluppi futuri]()
