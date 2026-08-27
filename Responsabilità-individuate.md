@@ -22,7 +22,7 @@ it.unicam.cs.mpgc.rpg129097
 
 ## Interfacce (`interfaces`)
 
-**Responsabilità:** definire contratti astratti che disaccoppiano il dominio da un'implementazione concreta, abilitando l'estendibilità (si veda [[Estendibilità]]).
+**Responsabilità:** definire contratti astratti che disaccoppiano il dominio da un'implementazione concreta, abilitando l'estendibilità del codice.
 
 - Contratto per rappresentare una proposizione/affermazione con esito verificabile.
 - Contratto per rappresentare un elemento capace di validare un'intuizione fornita dal giocatore.
