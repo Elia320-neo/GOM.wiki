@@ -10,7 +10,7 @@ NPC, narrazioni e proposizioni sono risorse che vivono in tre file JSON separati
 
 ## 2. Interfacce 
 
-Le interfacce `Proposizione` e `Validatore` definiscono contratti astratti indipendenti dalle implementazioni concrete attuali.
+Le interfacce `Proposizione` e `Validatore` definiscono contratti astratti indipendenti dalle implementazioni concrete
 
 - è possibile introdurre **nuovi tipi di proposizione** (es. proposizioni con esiti multipli, pesate, con scadenza) implementando `Proposizione`, senza toccare `ArchivioProposizioni`, `PersonaggioPrincipale` o `GeneratorePartita`, che dipendono solo dall'interfaccia
 
