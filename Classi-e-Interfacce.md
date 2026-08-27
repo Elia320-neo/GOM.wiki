@@ -35,20 +35,26 @@ Implementazione concreta di `Proposizione`: una coppia descrizione/esito boolean
 Responsabilità: rappresentare un singolo "fatto" verificabile del gioco (letto da file JSON).
 
 ### `ArchivioProposizioni`
-Responsabilità: mantenere la collezione di tutte le `Proposizione` disponibili in una partita, indicizzate per descrizione (`LinkedHashMap`, per preservare l'ordine di inserimento), e permetterne la ricerca (`cerca`) o l'estrazione dell'intera collezione in sola lettura.
+Responsabilità: 
+- mantenere la collezione di tutte le `Proposizione` disponibili in una partita, indicizzate per descrizione (`LinkedHashMap`) 
+- permetterne la ricerca (`cerca`) 
+- permettere l'estrazione dell'intera collezione in sola lettura.
 
 ### `Giornata`
-Responsabilità: rappresentare una singola giornata di gioco — numero identificativo, lista **immutabile** di esattamente 3 `NPC` e testo di narrazione — validandone l'invariante (esattamente 3 NPC) in fase di costruzione.
+Responsabilità: rappresentare una singola giornata di gioco
 
 ### `Partita`
-Responsabilità: orchestrare l'avanzamento di una partita "one-shot" composta da 3 `Giornata` fisse — sapere qual è la giornata corrente, se la partita è terminata e come avanzare alla giornata successiva (invocando `PersonaggioPrincipale.valutaLivello` prima di avanzare). Non contiene logica di punteggio, che resta di competenza di `PersonaggioPrincipale`.
+Responsabilità: 
+- orchestrare l'avanzamento di una partita 
+- sapere qual è la giornata corrente
+- avanzare alla giornata successiva
 
 ### `GeneratorePartita`
 Responsabilità: costruire una `Partita` completa a partire dai dati grezzi. Nello specifico:
-- carica gli NPC disponibili (`ParserNPC`) e le narrazioni delle giornate (`ParserNarrazioni`) dai relativi JSON;
-- verifica che siano disponibili abbastanza NPC (9) e che esista la narrazione per ciascuna delle 3 giornate, fallendo in modo esplicito (`IllegalStateException`) altrimenti;
-- per ogni giornata, seleziona gli NPC e assegna loro un'intuizione presa (senza ripetizioni, tramite `Iterator`) dall'`ArchivioProposizioni`;
-- crea il `PersonaggioPrincipale` del giocatore.
+- carica gli NPC disponibili (`ParserNPC`) e le narrazioni delle giornate (`ParserNarrazioni`) dai relativi JSON
+- verifica che siano disponibili abbastanza NPC 
+- seleziona gli NPC e assegna loro un'intuizione
+- crea il `PersonaggioPrincipale` del giocatore
 
 ## Package `interfaces`
 
