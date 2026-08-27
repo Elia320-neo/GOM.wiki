@@ -19,10 +19,10 @@ Rappresenta il personaggio del giocatore. Responsabilità:
 Rappresenta un personaggio non giocante.<br>
 Responsabilità: rappresentare i dati di un NPC incontrato in gioco.
 
-### `Item implements Validatore`
-Rappresenta un oggetto di gioco (nome, descrizione, stato "utilizzato"). Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioProposizioni` collegato e restituendo la `Proposizione` corrispondente (o il comportamento di fallback dell'archivio se non trovata).
+### `Item`
+Rappresenta un oggetto di gioco (nome, descrizione, stato "utilizzato").<br> Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioProposizioni` collegato e restituendo la `Proposizione` corrispondente (o il comportamento di fallback dell'archivio se non trovata).
 
-### `Informazione implements Proposizione`
+### `Informazione`
 Implementazione concreta di `Proposizione`: una coppia descrizione/esito booleano. Responsabilità: rappresentare un singolo "fatto" verificabile del gioco (letto da file JSON).
 
 ### `ArchivioProposizioni`
