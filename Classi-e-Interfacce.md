@@ -48,18 +48,20 @@ Contratto per un elemento in grado di validare un'intuizione fornita dal giocato
 
 ## Package `controller`
 
-### `MainApp`
-Loader del programma. Responsabilità: 
+### `MainApp` Punto d'ingresso del programma
+
+Responsabilità: 
 - configurare lo `Stage` principale 
 - caricare la scena iniziale (`start.fxml`) 
 - impostare dimensioni/titolo della finestra.
 
 ### `SceneController`
+
 Responsabilità: gestire la navigazione tra le diverse scene dell'applicazione JavaFX.
 
-### `StartController`
-Gestisce la schermata iniziale. Responsabilità:
- 
+### `StartController` Gestisce la schermata iniziale. 
+
+Responsabilità:
 - validare il nome inserito 
 - caricare l'`ArchivioProposizioni` (`ParserProposizioni`), 
 - generare la partita (`GeneratorePartita`) 
@@ -68,8 +70,14 @@ Gestisce la schermata iniziale. Responsabilità:
 ### `NarrazioneController`
 Responsabilità: mostrare il testo narrativo, distinguendo tra narrazione introduttiva e narrazione della giornata corrente, gestire il passaggio alla schermata di gioco o, se la partita è terminata, alla schermata finale.
 
-### `GameController`
-Responsabilità: gestire l'intero ciclo di interazione con gli NPC di una giornata — visualizzazione dei dati dell'NPC corrente, gestione delle scelte "Fidati"/"Non fidarti", visualizzazione dell'oggetto ricevuto, verifica dell'esito reale, aggiornamento delle statistiche a video e avanzamento all'NPC successivo (o ritorno alla narrazione a fine giornata).
+### `GameController` Gestisce l'intero ciclo di interazione 
+Responsabilità:
+- visualizzare dati dell'NPC corrente 
+- gestire le scelte "Fidati"/"Non fidarti"
+- visualizzare l'oggetto ricevuto
+- verificare l'esito reale della scelta
+- aggiornare le statistiche a video 
+- avanzare la partita
 
 ### `FineController`
 Responsabilità: mostrare il riepilogo finale (esperienza, livello, validazioni) e gestire le azioni di chiusura applicazione o nuova partita.
