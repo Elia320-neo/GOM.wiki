@@ -55,8 +55,9 @@ Responsabilità: bootstrap dell'applicazione JavaFX — configura lo `Stage` pri
 Responsabilità: **utility centralizzata per il cambio di scena**. Carica un file FXML, ne recupera il controller e — tramite reflection (`getMethod("setPartita", ...)`) — gli passa i dati necessari (`Partita`, ed eventualmente un testo), senza dover conoscere in anticipo il tipo concreto del controller di destinazione. Mantiene un riferimento statico allo `Stage` principale.
 
 ### `StartController`
-Responsabilità: gestire la schermata iniziale.
-
+Gestisce la schermata iniziale.<br>
+Responsabilità:
+ 
 - validare il nome inserito 
 - caricare l'`ArchivioProposizioni` (`ParserProposizioni`), 
 - generare la partita (`GeneratorePartita`) 
