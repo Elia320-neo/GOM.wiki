@@ -11,9 +11,9 @@ Durante lo sviluppo del progetto GOM sono stati utilizzati strumenti di Intellig
 
 - Assistenza nella creazione delle schermate di gioco `.fxml` e dello stile delle schermate di gioco `.css`
 
-## GitHub Copilot
+## Microsoft Copilot
 
-È stato utilizzato GitHub Copilot come strumento di confronto sulla modellazione:
+È stato utilizzato Copilot come strumento di confronto sulla modellazione:
 
 - Discussione sulla modellazione del dominio (personaggi, giornate, proposizioni, oggetti/validatori) e sulla definizione delle gerarchie tra le classi.
 - Confronto sulla separazione delle responsabilità tra `model`, `controller`, `interfaces` e `utils`.
