@@ -48,7 +48,7 @@ Contratto per un elemento in grado di validare un'intuizione fornita dal giocato
 
 ## Package `controller`
 
-### `MainApp` Punto d'ingresso del programma
+### `MainApp` - Punto d'ingresso del programma
 
 Responsabilità: 
 - configurare lo `Stage` principale 
@@ -70,7 +70,7 @@ Responsabilità:
 ### `NarrazioneController`
 Responsabilità: mostrare il testo narrativo, distinguendo tra narrazione introduttiva e narrazione della giornata corrente, gestire il passaggio alla schermata di gioco o, se la partita è terminata, alla schermata finale.
 
-### `GameController` Gestisce l'intero ciclo di interazione 
+### `GameController` - Gestisce l'intero ciclo di interazione 
 Responsabilità:
 - visualizzare dati dell'NPC corrente 
 - gestire le scelte "Fidati"/"Non fidarti"
