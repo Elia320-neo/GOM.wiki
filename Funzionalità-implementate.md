@@ -7,16 +7,16 @@ Questa pagina descrive le funzionalità di gioco implementate in GOM, seguendo i
 Nella schermata iniziale (`start.fxml` / `StartController`) il giocatore inserisce il proprio nome:
 
 - il nome viene ripulito da spazi iniziali/finali
-- se risulta vuoto, viene mostrato un messaggio che invita a inserire un nome valido e la partita non parte
-- se valido, viene generata una nuova partita e si passa automaticamente alla schermata di narrazione introduttiva
+- se risulta vuoto, viene mostrato un messaggio che invita ad inserire un nome valido e la partita non parte
+- se risulta valido, viene generata una nuova partita e si passa automaticamente alla schermata di narrazione introduttiva
 
 ## 2. Generazione della partita
 
 Ad ogni avvio viene generata una **nuova partita "one-shot"**. La generazione della partita crea:
 
 - **3 giornate** (`Giornata`), ciascuna con **3 NPC** (`NPC`), per un totale di **9 NPC** per partita
-- ogni NPC riceve un **oggetto** (`Item`) con nome/descrizione e un'**intuizione** (un'affermazione da verificare), pescata dall'archivio delle proposizioni disponibili
-- il testo narrativo di ciascuna giornata, caricato dal file di risorse dedicato
+- ogni NPC riceve un **oggetto** (`Item`) con nome/descrizione e un'**intuizione** (un'affermazione da verificare), pescata dall'archivio delle proposizioni disponibili ('ArchivioProposizioni')
+- il testo narrativo di ciascuna giornata, caricato dal file di risorse dedicato ('narrazioni.json')
 
 ## 3. Narrazione
 
