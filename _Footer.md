@@ -30,8 +30,8 @@ Il giocatore deve:
 ## Obiettivo del progetto
 
 L’obiettivo del progetto è realizzare un applicativo Java che implementi un Gioco di Ruolo.<br>
-L’applicazione si impegna a  garantire: 
-- possibili future estensioni per l’utilizzo su più dispositivi 
+L’applicazione si impegna a: 
+- garantire future estensioni per l’utilizzo su più dispositivi 
 - facilitare l’integrazione di nuove funzionalità
 - fornire un'interfaccia grafica
 - fornire meccanismi per la persistenza dei dati
