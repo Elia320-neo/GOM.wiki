@@ -10,7 +10,7 @@ Astrazione comune a personaggio giocante e non giocante. Responsabilità:
 - definire il metodo astratto `presentati()`
 
 ### `PersonaggioPrincipale`
-Rappresenta il personaggio del giocatore. **Responsabilità:**
+Rappresenta il personaggio del giocatore. Responsabilità:
 - gestire esperienza, livello e contatore delle validazioni effettuate;
 - implementare la logica di **fiducia** verso un NPC (`fidati`, `nonFidarti`)
 - valutare se il livello deve aumentare (`valutaLivello`)
