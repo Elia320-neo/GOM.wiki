@@ -1,5 +1,5 @@
 * [Descrizione del gioco]()
-* [Funzionalità implementate](funzionalità implementate)
+* [Funzionalità implementate](https://github.com/Elia320-neo/GOM/wiki/Funzionalit%C3%A0-implementate)
 * [Responsabilità delle classi]()
 * [Persistenza dei dati]()
 * [Sviluppi futuri]()
