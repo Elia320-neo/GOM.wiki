@@ -7,12 +7,12 @@ Questa pagina descrive le funzionalità di gioco implementate in GOM, seguendo i
 Nella schermata iniziale (`start.fxml` / `StartController`) il giocatore inserisce il proprio nome:
 
 - il nome viene ripulito da spazi iniziali/finali
-- se risulta vuoto, viene mostrato un messaggio (`prompt text`) che invita a inserire un nome valido e la partita non parte
+- se risulta vuoto, viene mostrato un messaggio che invita a inserire un nome valido e la partita non parte
 - se valido, viene generata una nuova partita e si passa automaticamente alla schermata di narrazione introduttiva
 
 ## 2. Generazione della partita
 
-Ad ogni avvio viene generata una **nuova partita "one-shot"**. La generazione della partita (`GeneratorePartita`) crea:
+Ad ogni avvio viene generata una **nuova partita "one-shot"**. La generazione della partita crea:
 
 - **3 giornate** (`Giornata`), ciascuna con **3 NPC** (`NPC`), per un totale di **9 NPC** per partita
 - ogni NPC riceve un **oggetto** (`Item`) con nome/descrizione e un'**intuizione** (un'affermazione da verificare), pescata dall'archivio delle proposizioni disponibili
@@ -33,7 +33,7 @@ Per ciascun NPC della giornata corrente (`GameController`), il giocatore:
 2. sceglie se **fidarsi** (`onFidati`) o **non fidarsi** (`onNonFidarti`) dell'intuizione ricevuta
 3. riceve in cambio l'**oggetto** (`Item`) associato all'NPC, di cui vengono mostrati nome e descrizione
 4. preme **"Verifica"** per scoprire l'esito reale della propria scelta, con relativo aggiornamento di esperienza e contatore delle validazioni effettuate
-5. prosegue con l'NPC successivo, finché non sono stati affrontati tutti e 3 gli NPC della giornata, dopodiché si torna alla narrazione della giornata successiva (o alla schermata finale, se era l'ultima giornata)
+5. preme **continua** per passare all'NPC successivo, finché non sono stati affrontati tutti e 3 gli NPC della giornata, dopodiché si torna alla narrazione della giornata successiva (o alla schermata finale, se era l'ultima giornata)
 
 ## 5. Sistema di punteggio ed esperienza
 
