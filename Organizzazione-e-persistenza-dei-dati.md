@@ -3,13 +3,13 @@
 ## Partita "one-shot"
  
 GOM **non implementa un sistema di salvataggio/caricamento** dello stato di gioco tra sessioni diverse ma si limita
-ad orchestrare partite a se stanti dove nessun dato viene salvato fra partite diverse.
+ad orchestrare partite a sé stanti dove nessun dato viene salvato fra partite diverse.
  
 Lo stato di una partita (`Partita`, `Giornata`, `NPC`, `PersonaggioPrincipale`, ecc.) vive **esclusivamente in memoria (RAM)** per tutta la durata dell'esecuzione dell'applicazione e viene distrutto alla chiusura del programma o all'avvio di una nuova partita (pulsante "Gioca di nuovo").
  
 ## Dati statici di gioco (contenuti, non stato)
  
-Ciò che *viene* persistito su disco non è lo stato di una partita, ma il **contenuto statico del gioco** — i dati "di design" che alimentano ogni nuova partita. Sono tre file **JSON**, inclusi come risorse dell'applicazione in `src/main/resources/`:
+Ciò che **persiste** sul disco è il **contenuto statico del gioco**, ovvero i dati "di design" che alimentano ogni nuova partita. Sono tre file **JSON**, inclusi come risorse dell'applicazione in `src/main/resources/`:
  
 | File | Contenuto | Deserializzato in |
 |---|---|---|
