@@ -3,6 +3,7 @@
 Dettaglio di ogni classe/interfaccia sviluppata, con la relativa responsabilità principale (Single Responsibility).
 
 ## Package `model`
+<img width="5288" height="4988" alt="image" src="https://github.com/user-attachments/assets/482da0d1-754d-4206-abe8-2c434c4554aa" />
 
 ### `Personaggio` 
 Astrazione comune a personaggio giocante e non giocante.<br> 
