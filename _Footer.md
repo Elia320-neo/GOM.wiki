@@ -25,3 +25,13 @@ Il giocatore deve:
 * [Persistenza dei dati](https://github.com/Elia320-neo/GOM/wiki/Organizzazione-e-persistenza-dei-dati)
 * [Sviluppi futuri](https://github.com/Elia320-neo/GOM/wiki/Sviluppi-futuri)
 * [Uso di Strumenti AI]()
+
+
+## Obiettivo del progetto
+
+L’obiettivo del progetto è realizzare un applicativo Java che implementi un Gioco di Ruolo.<br>
+L’applicazione si impegna a  garantire: 
+- possibili future estensioni per l’utilizzo su più dispositivi 
+- facilitare l’integrazione di nuove funzionalità
+- fornire un'interfaccia grafica
+- fornire meccanismi per la persistenza dei dati
