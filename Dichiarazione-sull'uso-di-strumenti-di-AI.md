@@ -1,12 +1,12 @@
-# 🤖 Dichiarazione uso dell'AI
 
 Durante lo sviluppo del progetto GOM sono stati utilizzati strumenti di Intelligenza Artificiale come supporto alle attività di progettazione e implementazione.
 
-## 🧠 Claude Code (Anthropic)
+## Claude Code (Anthropic)
 
 È stato utilizzato Claude Code come strumento di generazione di template:
 
 - Generazione di una prima versione non stabile di template per classi e metodi (scheletri di classi, firme di metodo, struttura iniziale dei controller JavaFX), usata come punto di partenza da rifinire manualmente.
+
 - Supporto nella comprensione e nella correzione di errori di compilazione (JavaFX/FXML, generics con Gson/`TypeToken`, gestione delle eccezioni).
 
 ## 🤝 GitHub Copilot
