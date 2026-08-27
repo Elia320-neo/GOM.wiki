@@ -1,10 +1,9 @@
-# Meccanismi per integrare nuove funzionalità
 
 Il progetto adotta alcuni accorgimenti architetturali pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti senza dover modificare in profondità il codice esistente.
 
 ## 1. Contenuti di gioco esternalizzati in JSON
 
-NPC, narrazioni e proposizioni **non sono codificati nel sorgente Java**, ma vivono in tre file JSON separati (`npc.json`, `narrazioni.json`, `archivio_esiti.json`, si veda [[Organizzazione Dati e Persistenza]]). Questo permette di:
+NPC, narrazioni e proposizioni **non sono codificati nel sorgente Java**, ma vivono in tre file JSON separati (`npc.json`, `narrazioni.json`, `archivio_esiti.json`. Questo permette di:
 
 - aggiungere nuovi NPC, oggetti, intuizioni o testi narrativi semplicemente modificando i file JSON, **senza ricompilare l'applicazione**;
 - gestire il bilanciamento/contenuto del gioco (quante proposizioni vere/false, quanti NPC) separatamente dalla logica di programmazione.
