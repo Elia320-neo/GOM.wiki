@@ -72,10 +72,10 @@ Responsabilità: mostrare il riepilogo finale (esperienza, livello, validazioni)
 Responsabilità: contenitore centralizzato di costanti di configurazione (numero giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene FXML). 
 
 ### `NPCData` / `NarrazioneData` (DTO)
-Responsabilità: rappresentano sottoforma di DTO la struttura grezza di un NPC e di una narrazione di giornata così come deserializzata da JSON, disaccoppiando il formato di persistenza dal modello di dominio (`NPC`, `Giornata`).
+Responsabilità: rappresentano sottoforma di DTO la struttura grezza di un NPC e di una narrazione di giornata, disaccoppiando il formato di persistenza dal modello di dominio (`NPC`, `Giornata`).
 
 ### `ParserNPC`, `ParserNarrazioni`, `ParserProposizioni`
-Responsabilità: caricare e deserializzare (tramite **Gson**) rispettivamente `npc.json`, `narrazioni.json` e `archivio_esiti.json` dal classpath dell'applicazione, restituendo DTO o, nel caso di `ParserProposizioni`, direttamente un `ArchivioProposizioni` pronto all'uso. Ognuna incapsula la gestione degli errori di lettura/parsing (risorsa mancante, JSON malformato) sollevando un'eccezione esplicita.
+Responsabilità: caricare e deserializzare (tramite **Gson**) rispettivamente `npc.json`, `narrazioni.json` e `archivio_esiti.json` dal classpath dell'applicazione.
 
 ### `NPCFactory`
 Responsabilità: **Factory** per la creazione di oggetti `NPC` di dominio a partire da un `NPCData` (DTO) e da una stringa di intuizione, costruendo internamente anche l'`Item` associato collegato all'`ArchivioProposizioni`.
