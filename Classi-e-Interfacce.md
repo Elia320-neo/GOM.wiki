@@ -12,11 +12,12 @@ Astrazione comune a personaggio giocante e non giocante. Responsabilità:
 ### `PersonaggioPrincipale`
 Rappresenta il personaggio del giocatore. Responsabilità:
 - gestire esperienza, livello e contatore delle validazioni effettuate;
-- implementare la logica di **fiducia** verso un NPC (`fidati`, `nonFidarti`), assegnando/sottraendo punti esperienza in base alla veridicità dell'intuizione;
-- valutare, a fine giornata, se il livello deve aumentare (`valutaLivello`), confrontando l'esperienza con soglie fisse.
+- implementare la logica di **fiducia** verso un NPC (`fidati`, `nonFidarti`)
+- valutare se il livello deve aumentare (`valutaLivello`)
 
 ### `NPC`
-Rappresenta un personaggio non giocante. Possiede un `Validatore` (l'oggetto/`Item` che l'NPC consegna) e una stringa di `intuizione` (l'affermazione da verificare). Responsabilità: rappresentare i dati di un NPC incontrato in gioco.
+Rappresenta un personaggio non giocante.<br>
+Responsabilità: rappresentare i dati di un NPC incontrato in gioco.
 
 ### `Item implements Validatore`
 Rappresenta un oggetto di gioco (nome, descrizione, stato "utilizzato"). Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioProposizioni` collegato e restituendo la `Proposizione` corrispondente (o il comportamento di fallback dell'archivio se non trovata).
