@@ -3,7 +3,9 @@
 Dettaglio di ogni classe/interfaccia sviluppata, con la relativa responsabilità principale (Single Responsibility).
 
 ## Package `model`
-<img width="1200" alt="Diagramma UML delle classi del progetto" src="https://github.com/user-attachments/assets/482da0d1-754d-4206-abe8-2c434c4554aa" />
+
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/7e387f20-d97c-40fa-84c6-6549c9551e51" />
+
 ### `Personaggio` 
 Astrazione comune a personaggio giocante e non giocante.<br> 
 
