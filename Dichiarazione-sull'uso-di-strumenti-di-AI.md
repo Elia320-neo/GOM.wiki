@@ -21,8 +21,8 @@ Durante lo sviluppo del progetto GOM sono stati utilizzati strumenti di Intellig
 
 L'intero codice è stato:
 
-- revisionato e personalizzato manualmente;
-- adeguato alla struttura del progetto;
-- sottoposto a test e corretto personalmente.
+- revisionato e personalizzato manualmente
+- adeguato alla struttura del progetto
+- sottoposto a test e corretto personalmente
 
 La logica di gioco, il model, i controller e le interfacce sono stati scritti autonomamente dall'autore del progetto. Il supporto AI è stato utilizzato per generare bozze iniziali di template e per discutere le scelte di modellazione, sotto costante guida e verifica critica da parte dell'autore.
