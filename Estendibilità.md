@@ -1,6 +1,5 @@
 
-Il progetto si impegna a seguire i principi SOLID pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti, limitando
-lo spaghetti code 🍝.
+Il progetto si impegna a seguire i principi SOLID 🪨 pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti, limitando la scrittura di spaghetti code 🍝.
 
 ## 1. Contenuti di gioco esternalizzati in JSON
 
