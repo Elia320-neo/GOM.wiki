@@ -4,16 +4,18 @@ Dettaglio di ogni classe/interfaccia sviluppata, con la relativa responsabilità
 
 ## Package `model`
 
-### `Personaggio` (astratta)
-Astrazione comune a personaggio giocante e non giocante: espone `nome` e `professione` e definisce il metodo astratto `presentati()`, demandato alle sottoclassi concrete.
+### `Personaggio` 
+Astrazione comune a personaggio giocante e non giocante. Responsabilità: 
+- esporre `nome` e `professione`
+- definire il metodo astratto `presentati()`
 
-### `PersonaggioPrincipale extends Personaggio`
+### `PersonaggioPrincipale`
 Rappresenta il personaggio del giocatore. Responsabilità:
 - gestire esperienza, livello e contatore delle validazioni effettuate;
 - implementare la logica di **fiducia** verso un NPC (`fidati`, `nonFidarti`), assegnando/sottraendo punti esperienza in base alla veridicità dell'intuizione;
 - valutare, a fine giornata, se il livello deve aumentare (`valutaLivello`), confrontando l'esperienza con soglie fisse.
 
-### `NPC extends Personaggio`
+### `NPC`
 Rappresenta un personaggio non giocante. Possiede un `Validatore` (l'oggetto/`Item` che l'NPC consegna) e una stringa di `intuizione` (l'affermazione da verificare). Responsabilità: rappresentare i dati di un NPC incontrato in gioco.
 
 ### `Item implements Validatore`
