@@ -30,7 +30,8 @@ I percorsi di questi file sono centralizzati come costanti in `CostantiGioco` (`
  
 ## Dal dato grezzo al modello di dominio
  
-I file JSON non vengono deserializzati direttamente nelle classi di dominio "ricche" (tranne il caso di `Informazione`, che implementa direttamente `Proposizione`): per NPC e narrazioni si passa da **DTO** dedicati (`NPCData`, `NarrazioneData`), semplici contenitori di campi pubblici che rispecchiano la struttura del JSON.
+I file JSON non vengono deserializzati direttamente nelle classi di dominio ma si utilizano dei **DTO** dedicati (`NPCData`, `NarrazioneData`), semplici contenitori di campi pubblici che rispecchiano la struttura del JSON.
+L'utilizzo dei DTO è preferibile in quanto permette di separare la rappresentazione dei dati esterni dalla logica del dominio, evitando di vincolare le classi del dominio alla struttura dei dati e al formato di serializzazione.
  
 La trasformazione da DTO a oggetto di dominio è responsabilità di classi dedicate:
  
@@ -40,7 +41,7 @@ Questa separazione (JSON → DTO → Factory → Modello di dominio) disaccoppia
  
 ## Coerenza dei dati
  
-`GeneratorePartita` verifica esplicitamente, alla costruzione, che i dati caricati siano sufficienti a generare una partita completa:
+`GeneratorePartita` verifica nel costruttore, che i dati caricati siano sufficienti a generare una partita completa:
  
 - che siano disponibili almeno **9 NPC** (`NPC_TOTALI = NPC_PER_GIORNATA × NUMERO_GIORNATE`, entrambi definiti in `CostantiGioco`);
 - che esista una narrazione per **ciascuna** delle 3 giornate;
