@@ -48,18 +48,11 @@ Contratto per un elemento in grado di validare un'intuizione fornita dal giocato
 
 ## Package `controller`
 
-### `MainApp` - Punto d'ingresso del programma
-
-Responsabilità: 
-- configurare lo `Stage` principale 
-- caricare la scena iniziale (`start.fxml`) 
-- impostare dimensioni/titolo della finestra.
-
 ### `SceneController`
 
 Responsabilità: gestire la navigazione tra le diverse scene dell'applicazione JavaFX.
 
-### `StartController` Gestisce la schermata iniziale. 
+### `StartController` -  Gestisce la schermata iniziale. 
 
 Responsabilità:
 - validare il nome inserito 
@@ -98,3 +91,10 @@ Responsabilità: costruire oggetti di dominio a partire da un `NPCData` (DTO) e 
 
 ### `NavigazioneTastiera`
 Responsabilità: abilitare la navigazione da tastiera (frecce sinistra/destra, invio) su un insieme di pulsanti di una schermata, in modo riutilizzabile da qualsiasi controller, senza duplicare la logica di gestione degli eventi tastiera.
+
+## `MainApp` - Punto d'ingresso del programma
+
+Responsabilità: 
+- configurare lo `Stage` principale 
+- caricare la scena iniziale (`start.fxml`) 
+- impostare dimensioni/titolo della finestra.
