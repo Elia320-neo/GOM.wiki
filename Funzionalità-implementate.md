@@ -1,4 +1,4 @@
-# Funzionalità implementate
+
 
 Questa pagina descrive le funzionalità di gioco implementate in GOM, seguendo il flusso di una partita.
 
