@@ -26,6 +26,7 @@ Responsabilità: rappresentare i dati di un NPC incontrato in gioco.
 
 ### `Item`
 Rappresenta un oggetto di gioco (nome, descrizione, stato "utilizzato").<br> 
+
 Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioProposizioni` 
 
 ### `Informazione`
