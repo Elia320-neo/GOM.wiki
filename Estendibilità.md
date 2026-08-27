@@ -24,7 +24,7 @@ La classe astratta `Personaggio` è pensata per essere estesa: oltre a `NPC` e `
 
 ## 4. `SceneController` disaccoppiato dai controller concreti
 
-`SceneController.cambia(...)` / `cambiaConTesto(...)` non conoscono a priori il tipo del controller della schermata di destinazione: usano la **reflection** (`getMethod("setPartita", ...)`) per invocare dinamicamente un metodo `setPartita` compatibile con i dati da trasmettere. Questo significa che:
+`SceneController.cambia(...)` / `cambiaConTesto(...)` gestiscono il passaggio dei dati alla nuova schermata senza dipendere direttamente dalla classe del suo controller. Una volta caricata la schermata, individuano il metodo `setPartita(...)` del controller e lo utilizzano per trasferire i dati necessari.
 
 - per aggiungere una **nuova schermata** (nuovo file FXML + nuovo controller) è sufficiente che il nuovo controller esponga un metodo `setPartita` con la firma attesa: non è necessario modificare `SceneController` per ogni nuova scena aggiunta al gioco.
 
