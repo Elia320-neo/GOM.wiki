@@ -67,9 +67,8 @@ Contratto per un elemento in grado di validare un'intuizione fornita dal giocato
 
 
 ## UML di Modellazione per `model` e `interfaces`
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/96ff680f-1b94-4c32-bb6b-4781b3b83215" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/96ff680f-1b94-4c32-bb6b-4781b3b83215" /><br>
 
-<br>
 ## Package `controller`
 
 ### `SceneController`
