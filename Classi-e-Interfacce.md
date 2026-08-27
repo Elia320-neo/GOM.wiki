@@ -25,7 +25,8 @@ Rappresenta un personaggio non giocante.<br>
 Responsabilità: rappresentare i dati di un NPC incontrato in gioco.
 
 ### `Item`
-Rappresenta un oggetto di gioco (nome, descrizione, stato "utilizzato").<br> Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioProposizioni` collegato e restituendo la `Proposizione` corrispondente (o il comportamento di fallback dell'archivio se non trovata).
+Rappresenta un oggetto di gioco (nome, descrizione, stato "utilizzato").<br> 
+Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioProposizioni` 
 
 ### `Informazione`
 Implementazione concreta di `Proposizione`: una coppia descrizione/esito booleano.<br>
