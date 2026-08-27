@@ -15,9 +15,8 @@ Nella schermata iniziale (`start.fxml` / `StartController`) il giocatore inseris
 Ad ogni avvio viene generata una **nuova partita "one-shot"**. La generazione della partita crea:
 
 - **3 giornate** (`Giornata`), ciascuna con **3 NPC** (`NPC`), per un totale di **9 NPC** per partita
-- ogni NPC riceve un **oggetto** (`Item`) con nome/descrizione e un'**intuizione** (un'affermazione da verificare), pescata dall'archivio delle proposizioni disponibili ('ArchivioProposizioni')
-- il testo narrativo di ciascuna giornata, caricato dal file di risorse dedicato ('narrazioni.json')
-
+- ogni NPC riceve un **oggetto** (`Item`) con nome/descrizione e un'**intuizione** (un'affermazione da verificare), pescata dall'archivio delle proposizioni disponibili (`ArchivioProposizioni`)
+- il testo narrativo di ciascuna giornata, caricato dal file di risorse dedicato (`narrazioni.json`)
 ## 3. Narrazione
 
 Il `NarrazioneController` gestisce due momenti narrativi distinti:
