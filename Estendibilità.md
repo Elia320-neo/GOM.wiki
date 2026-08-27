@@ -35,5 +35,3 @@ La classe astratta `Personaggio` (nome, professione, metodo astratto `presentati
 
 `CostantiGioco` raccoglie in un unico punto i parametri configurabili del gioco (numero di giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene). Modificare, ad esempio, il numero di giornate o di NPC per giornata parte da qui.
 
-> **Sviluppi futuri:** unificare `CostantiGioco.NPC_PER_GIORNATA` e `Giornata.NUMERO_NPC_PER_GIORNATA`, oggi duplicati, facendo riferire `Giornata` direttamente alla costante di `CostantiGioco`.
-
