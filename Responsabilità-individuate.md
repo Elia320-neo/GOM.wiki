@@ -1,5 +1,5 @@
 
-Il progetto è organizzato in package, ciascuno con una responsabilità architetturale ben definita (variante del pattern **MVC**, con JavaFX/FXML nel ruolo di *View*).
+Il progetto è organizzato in package, ciascuno con una responsabilità architetturale ben definita.
 
 ```
 it.unicam.cs.mpgc.rpg129097
@@ -29,7 +29,7 @@ it.unicam.cs.mpgc.rpg129097
 
 ## Controller (`controller`)
 
-**Responsabilità:** gestire l'interazione utente-schermata, collegare gli eventi FXML alla logica del model e orchestrare il passaggio tra le diverse schermate (scene) dell'applicazione. Non contengono regole di punteggio: si limitano a leggere/mostrare lo stato del model e a invocarne i metodi.
+**Responsabilità:** gestire l'interazione utente-schermata, collegare gli eventi FXML alla logica del model e orchestrare il passaggio tra le diverse schermate (scene) dell'applicazione. 
 
 - Gestione della schermata iniziale (inserimento nome, avvio partita).
 - Gestione della schermata di narrazione (introduttiva e di giornata).
@@ -46,5 +46,3 @@ it.unicam.cs.mpgc.rpg129097
 - Parsing dei file JSON (NPC, narrazioni, proposizioni) tramite Gson.
 - Creazione (factory) degli oggetti `NPC` di dominio a partire dai DTO.
 - Gestione della navigazione da tastiera, riutilizzabile su qualunque schermata.
-
-Per il dettaglio classe-per-classe delle responsabilità, vedi [[Classi e Interfacce]].
