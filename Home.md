@@ -41,4 +41,4 @@ L’applicazione si impegna a:
 
 ---
 
-Un ringraziamento speciale a Bianca per la collaborazione nella scrittura dei testi e del filo narrativo
+Un ringraziamento speciale a Bianca per la collaborazione nella scrittura dei testi e nella stesura del filo narrativo.
