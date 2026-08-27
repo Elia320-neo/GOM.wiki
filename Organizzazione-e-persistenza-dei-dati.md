@@ -1,6 +1,6 @@
 
  
-## Natura "one-shot" della partita
+## Partita "one-shot"
  
 GOM **non implementa un sistema di salvataggio/caricamento** dello stato di gioco tra sessioni diverse. Come esplicitamente documentato nel Javadoc della classe `Partita`:
  
