@@ -56,8 +56,6 @@ Responsabilità: costruire una `Partita` completa a partire dai dati grezzi. Nel
 - seleziona gli NPC e assegna loro un'intuizione
 - crea il `PersonaggioPrincipale` del giocatore
 
-<img width="1200" alt="image" src="https://github.com/user-attachments/assets/7e387f20-d97c-40fa-84c6-6549c9551e51" />
-<br>
 
 ## Package `interfaces`
 
@@ -67,6 +65,11 @@ Contratto per un'affermazione verificabile: espone `getDescrizione()` e `getEsit
 ### `Validatore`
 Contratto per un elemento in grado di validare un'intuizione fornita dal giocatore, restituendo la `Proposizione` corrispondente. Espone anche `getNome()` e `getDescrizione()`. Disaccoppia `NPC` dalla rappresentazione concreta dell'oggetto che consegna (attualmente `Item`).
 
+
+## UML di Modellazione per `model` e `interfaces`
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/96ff680f-1b94-4c32-bb6b-4781b3b83215" />
+
+<br>
 ## Package `controller`
 
 ### `SceneController`
