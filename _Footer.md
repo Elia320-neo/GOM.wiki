@@ -2,7 +2,8 @@
  
 Il gioco è ispirato alla short story horror di Harlan Ellison *[I Have No Mouth, and I Must Scream](https://en.wikipedia.org/wiki/I_Have_No_Mouth,_and_I_Must_Scream)*: nel corso di **3 giornate**, il giocatore incontra **3 NPC per giornata** e deve decidere, di volta in volta, se fidarsi o meno delle informazioni (intuizioni) che ciascuno di loro fornisce. Le scelte compiute influenzano i punti esperienza ottenuti e determinano il livello finale raggiunto al termine della partita.
 
-##Obiettivo del gioco
+##Obiettivo del giocoù
+
 Il giocatore deve: 
 
 - scegliere il proprio nome
