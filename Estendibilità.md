@@ -37,6 +37,3 @@ La classe astratta `Personaggio` (nome, professione, metodo astratto `presentati
 
 > **Sviluppi futuri:** unificare `CostantiGioco.NPC_PER_GIORNATA` e `Giornata.NUMERO_NPC_PER_GIORNATA`, oggi duplicati, facendo riferire `Giornata` direttamente alla costante di `CostantiGioco`.
 
-## 7. Pattern di parsing replicabile
-
-Le tre classi di parsing (`ParserNPC`, `ParserNarrazioni`, `ParserProposizioni`) seguono tutte lo stesso schema (lettura risorsa da classpath + deserializzazione Gson con `TypeToken` + gestione errori uniforme). Per aggiungere un **nuovo tipo di dato caricabile da JSON** (es. un catalogo di eventi speciali), è possibile replicare questo schema creando un nuovo Parser e un nuovo DTO coerenti con quelli esistenti, mantenendo lo stile del codice omogeneo.
