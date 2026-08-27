@@ -1,4 +1,4 @@
-
+# Meccanismi per integrare nuove funzionalità
 
 Il progetto adotta alcuni accorgimenti architetturali pensati per rendere più semplice l'aggiunta di nuovi contenuti o comportamenti senza dover modificare in profondità il codice esistente.
 
@@ -36,7 +36,7 @@ La classe astratta `Personaggio` (nome, professione, metodo astratto `presentati
 
 `CostantiGioco` raccoglie in un unico punto i parametri configurabili del gioco (numero di giornate, NPC per giornata, percorsi dei file di risorsa, nomi delle scene). Modificare, ad esempio, il numero di giornate o di NPC per giornata parte da qui.
 
-> **Nota per chi estende il progetto:** il numero di NPC per giornata è oggi verificato in due punti distinti — la costante `CostantiGioco.NPC_PER_GIORNATA` (usata da `GeneratorePartita`) e la costante privata `Giornata.NUMERO_NPC_PER_GIORNATA` (usata per validare la lista NPC nel costruttore di `Giornata`). Chi volesse cambiare questo numero deve aggiornare **entrambi** i valori in modo coerente, oppure — come miglioramento futuro — far riferire `Giornata` direttamente a `CostantiGioco.NPC_PER_GIORNATA`.
+> **Sviluppi futuri:** unificare `CostantiGioco.NPC_PER_GIORNATA` e `Giornata.NUMERO_NPC_PER_GIORNATA`, oggi duplicati, facendo riferire `Giornata` direttamente alla costante di `CostantiGioco`.
 
 ## 7. Pattern di parsing replicabile
 
