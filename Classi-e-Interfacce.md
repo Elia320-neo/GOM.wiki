@@ -49,14 +49,16 @@ Contratto per un elemento in grado di validare un'intuizione fornita dal giocato
 ## Package `controller`
 
 ### `MainApp extends Application`
-Responsabilità: bootstrap dell'applicazione JavaFX — configura lo `Stage` principale, carica la scena iniziale (`start.fxml`) e imposta dimensioni/titolo della finestra.
+Loader del programma. Responsabilità: 
+- configurare lo `Stage` principale 
+- caricare la scena iniziale (`start.fxml`) 
+- impostare dimensioni/titolo della finestra.
 
 ### `SceneController`
 Responsabilità: **utility centralizzata per il cambio di scena**. Carica un file FXML, ne recupera il controller e — tramite reflection (`getMethod("setPartita", ...)`) — gli passa i dati necessari (`Partita`, ed eventualmente un testo), senza dover conoscere in anticipo il tipo concreto del controller di destinazione. Mantiene un riferimento statico allo `Stage` principale.
 
 ### `StartController`
-Gestisce la schermata iniziale.<br>
-Responsabilità:
+Gestisce la schermata iniziale. Responsabilità:
  
 - validare il nome inserito 
 - caricare l'`ArchivioProposizioni` (`ParserProposizioni`), 
