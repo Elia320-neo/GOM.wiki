@@ -8,9 +8,9 @@ NPC, narrazioni e proposizioni sono risorse che vivono in tre file JSON separati
 - aggiungere nuovi NPC, oggetti, intuizioni o testi narrativi semplicemente modificando i file JSON, **senza ricompilare l'applicazione**;
 - gestire il bilanciamento/contenuto del gioco (quante proposizioni vere/false, quanti NPC) separatamente dalla logica di programmazione.
 
-## 2. Interfacce come punti di estensione del dominio
+## 2. Interfacce 
 
-Le interfacce `Proposizione` e `Validatore` (package `interfaces`) definiscono contratti astratti indipendenti dalle implementazioni concrete attuali (`Informazione`, `Item`):
+Le interfacce `Proposizione` e `Validatore` definiscono contratti astratti indipendenti dalle implementazioni concrete attuali.
 
 - è possibile introdurre **nuovi tipi di proposizione** (es. proposizioni con esiti multipli, pesate, con scadenza) implementando `Proposizione`, senza toccare `ArchivioProposizioni`, `PersonaggioPrincipale` o `GeneratorePartita`, che dipendono solo dall'interfaccia;
 - allo stesso modo, è possibile introdurre **nuovi tipi di oggetto/validatore** (diversi da `Item`) implementando `Validatore`, riutilizzabili ovunque un `NPC` si aspetti un validatore, senza modificare la classe `NPC`.
