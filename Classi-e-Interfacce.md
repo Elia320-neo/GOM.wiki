@@ -31,6 +31,7 @@ Responsabilità: validare un'intuizione testuale cercandola nell'`ArchivioPropos
 
 ### `Informazione`
 Implementazione concreta di `Proposizione`: una coppia descrizione/esito booleano.<br>
+
 Responsabilità: rappresentare un singolo "fatto" verificabile del gioco (letto da file JSON).
 
 ### `ArchivioProposizioni`
