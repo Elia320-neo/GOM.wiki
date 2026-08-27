@@ -37,6 +37,7 @@ La trasformazione da DTO a oggetto di dominio è responsabilità di classi dedic
  
 - `NPCFactory.crea(NPCData, String intuizione)` costruisce un `NPC` completo (con relativo `Item`) a partire da un `NPCData`;
 - `GeneratorePartita` orchestra l'intero processo, combinando `NPCData`, narrazioni e `ArchivioProposizioni` per produrre una `Partita` pronta al gioco.<br>
+
 Questa separazione (JSON → DTO → Factory → Modello di dominio) disaccoppia il formato di persistenza dei dati dalla struttura interna del dominio: il formato del JSON può evolvere senza impattare direttamente le classi di gioco, e viceversa.
  
 ## Coerenza dei dati
