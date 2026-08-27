@@ -5,7 +5,9 @@ Dettaglio di ogni classe/interfaccia sviluppata, con la relativa responsabilità
 ## Package `model`
 
 ### `Personaggio` 
-Astrazione comune a personaggio giocante e non giocante.<br> Responsabilità: 
+Astrazione comune a personaggio giocante e non giocante.<br> 
+
+Responsabilità: 
 - esporre `nome` e `professione`
 - definire il metodo astratto `presentati()`
 
