@@ -66,7 +66,7 @@ Contratto per un'affermazione verificabile: espone `getDescrizione()` e `getEsit
 Contratto per un elemento in grado di validare un'intuizione fornita dal giocatore, restituendo la `Proposizione` corrispondente. Espone anche `getNome()` e `getDescrizione()`. Disaccoppia `NPC` dalla rappresentazione concreta dell'oggetto che consegna (attualmente `Item`).
 
 
-## UML di Modellazione per `model` e `interfaces`
+## UML per `model` e `interfaces`
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/96ff680f-1b94-4c32-bb6b-4781b3b83215" /><br>
 
 ## Package `controller`
